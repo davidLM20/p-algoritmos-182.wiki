@@ -1,5 +1,7 @@
-* # Comandos
+# Comandos
 *  **git clone** => clonar un repositorio 
+
+* **git status** =>cual es el estados del repositorio
 
 * **git add .** => añadir informacion o modificar el repositorio
 
@@ -12,4 +14,6 @@
  ---------o--------
 
 * **git pull**
+
+![](https://github.com/davidLM20/p-algoritmos-182/raw/master/images/gitbash.PNG)
 
